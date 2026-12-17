@@ -1,0 +1,16 @@
+ROADREADY KENYA — STATIC EDITION
+
+1. Extract all ZIP files into one folder.
+2. Double-click index.html to start learning. No Node.js or npm needed.
+3. For reliable local progress, host the extracted files on GitHub Pages
+   (or use an optional static HTTP server; see README.md).
+
+You begin as a Guest learner. Registration is optional.
+Create a named local profile in Profile, optionally copying guest progress.
+Progress is saved only in your current browser using localStorage.
+It does not sync across browsers or devices. Clearing browser site data
+may erase it. These are not secure online accounts.
+
+To publish: put index.html and its accompanying folders in your GitHub
+repository root, then Settings > Pages > Deploy from a branch > main > root.
+See README.md for complete instructions.
